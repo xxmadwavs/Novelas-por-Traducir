@@ -16,6 +16,51 @@
 
 const LIBROS = [
   {
+    "id": "only-you-are-superior",
+    "titulo": "Only you are superior",
+    "autora": "Flower of memory",
+    "anio": 2025,
+    "paginas": 303,
+    "portada": "https://cdn-local.mebmarket.com/meb/server1/342209/Thumbnail/book_detail_large.gif?8",
+    "sinopsis": "El amor, el dolor, las artimañas y las puñaladas por la espalda...",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": true,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": true
+  },
+  {
+    "id": "love-in-the-fast-lane",
+    "titulo": "Love in The Fast Lane",
+    "autora": "Rainbow Poet",
+    "anio": null,
+    "paginas": null,
+    "portada": "https://preview.redd.it/fayeatoms-new-series-is-an-adaptation-of-the-novel-love-in-v0-xrvaltmfqeoh1.jpeg?width=640&crop=smart&auto=webp&s=30572fe1888e0142c5d2a5f2c78f4b64d77ae3e6",
+    "sinopsis": "\"Cuando Pakwan, una chica supersticiosa del norte de Tailandia, tiene que hacer prácticas en un taller de reparación de autos de lujo, le sale un día de la patada. Derrama aceite en su propia camisa y luego termina en una discusión acalorada con el mecánico grosero, \"P' Kael\"\n\nLo que Pakwan no sabe es que este mecánico tan extravagante en realidad es Mintra, la heredera traviesa del dueño del taller, que tiene su destino en las manos.\n\n¿La van a dejar muy golpeada o le van a arreglar el corazón?\n\nEste amor no necesita arreglo",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": true,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": true
+  },
+  {
+    "id": "little-bit-little-more",
+    "titulo": "Little Bit Little More",
+    "autora": "ChaoPlanoy",
+    "anio": 2022,
+    "paginas": 516,
+    "portada": "https://cdn-local.mebmarket.com/meb/server1/200744/Thumbnail/book_detail_large.gif?2",
+    "sinopsis": "Soy «Min Mina»\nUna mujer guapa y con estilo, que sabe cuidarse y que ha estado soltera desde que nació\nNadie sabe que siempre he escondido a «ella» en mi corazón\n\nElla es «Yiwa Huan Yiwa»\nUna antigua compañera de clase que ama la justicia por encima de todo\nSus hazañas y su valentía están grabadas en mi corazón y nunca las olvidaré\nPero mi terquedad me llevó a dejarla escapar, para mi gran pesar.\n\nHasta que llegó la reunión de antiguos alumnos.\nAsí pudimos volver a vernos y retomar el vínculo que se había roto.\nSin embargo, numerosos obstáculos se interponen en nuestro camino para impedir nuestro amor por todos los medios.\n¿Podrá Min Mina, la chica con estilo, volver a enfrentarse a la vida?",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": false,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": true
+  },
+  {
     "id": "beside-the-dragon",
     "titulo": "Beside the Dragon",
     "autora": "Salmon",
@@ -28,7 +73,7 @@ const LIBROS = [
     "serie": false,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "lost-in-you-no-lo-encuentro-en-meb",
@@ -43,7 +88,7 @@ const LIBROS = [
     "serie": false,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "the-girl-from-my-dreams",
@@ -58,7 +103,7 @@ const LIBROS = [
     "serie": false,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "mae-liang-netsa",
@@ -73,7 +118,7 @@ const LIBROS = [
     "serie": false,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "the-editor-s-midlife-love",
@@ -88,7 +133,7 @@ const LIBROS = [
     "serie": false,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "if",
@@ -550,21 +595,6 @@ const LIBROS = [
     "sinopsis": "«Si tuviera la oportunidad de volver al instituto, sería genial», porque esa fue la mejor época de su vida, aunque también la que más le hace lamentarse. Praewproud tiene cosas que quiere arreglar... sobre todo lo que pasó entre ella y aquella chica.",
     "escogida": false,
     "escogidaPor": "",
-    "serie": false,
-    "saga": "",
-    "sagaNumero": null,
-    "nueva": false
-  },
-  {
-    "id": "laundry-love-chaos",
-    "titulo": "Laundry Love Chaos",
-    "autora": "zonlich",
-    "anio": 2021,
-    "paginas": 486,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/163914/Thumbnail/book_detail_large.gif?14",
-    "sinopsis": "«¿Qué parte de la ropa interior de la clienta se ha dañado, por favor?»\n(Son los calzoncillos.)\n¿En serio? ¿De verdad hay gente en este mundo que plancha los calzoncillos?\nAiron se quedó atónita ante la extraña queja de la joven clienta y tenía que ver su cara para saber qué aspecto tenía.",
-    "escogida": false,
-    "escogidaPor": "admin",
     "serie": false,
     "saga": "",
     "sagaNumero": null,
