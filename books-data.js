@@ -16,6 +16,21 @@
 
 const LIBROS = [
   {
+    "id": "love-me-to-hurt-me",
+    "titulo": "Love Me To Hurt Me",
+    "autora": "Lalanon",
+    "anio": 2026,
+    "paginas": 449,
+    "portada": "https://cdn-local.mebmarket.com/meb/server1/481099/Thumbnail/book_detail_large.gif?3",
+    "sinopsis": "Kasira es fuerza, orgullo y pasión. Atthawadi es paciencia, sinceridad y devoción silenciosa. Fueron amantes, hasta que una dolorosa traición las separó. Años después, Kasira aún no puede perdonar a la mujer que creyó que la había engañado.\n\nCuando Atthawadi regresa a su vida, viejas heridas y sentimientos resurgen. Entonces, un despiadado hombre de negocios pone sus ojos en las tierras y la fortuna de la familia Maneeya.\n\nCon el amor y la familia en juego, ¿cómo afrontará Kasira las dos batallas que ahora se le presentan?",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": true,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": true
+  },
+  {
     "id": "only-you-are-superior",
     "titulo": "Only you are superior",
     "autora": "Flower of memory",
