@@ -811,9 +811,11 @@ function renderListaAsignacion(){
 
   listaAsignacion.innerHTML = libros.map(libro=>{
     const fila = progresoAsignacion[libro.id];
+    const porcentajeActual = (fila && fila.progreso_porcentaje !== null && fila.progreso_porcentaje !== undefined)
+      ? fila.progreso_porcentaje : '';
     const estadoTexto = fila
-      ? `${fila.escogida ? 'Escogida' : 'Libre'}${fila.escogida_por ? ' · ' + escapeHtml(fila.escogida_por) : ''}${fila.estado ? ' · ' + escapeHtml(fila.estado) : ''}`
-      : (libro.escogida ? `Escogida (según books-data.js) · ${escapeHtml(libro.escogidaPor||'')} — sin cuenta vinculada` : 'Libre');
+      ? `${fila.escogida ? 'Escogida' : 'Libre'}${fila.escogida_por ? ' · ' + escapeHtml(fila.escogida_por) : ''}${fila.estado ? ' · ' + escapeHtml(fila.estado) : ''}${porcentajeActual !== '' ? ' · ' + porcentajeActual + '%' : ''}`
+      : 'Libre';
 
     return `
     <div class="fila-asignacion" data-libro="${libro.id}">
@@ -821,7 +823,7 @@ function renderListaAsignacion(){
       <span class="estado-actual">${estadoTexto}</span>
       <div class="fila-controles">
         <select class="sel-perfil" data-libro="${libro.id}">
-          <option value="">— elegir traductora —</option>
+          <option value="">${fila && fila.escogida ? '— mantener traductora actual —' : '— elegir traductora —'}</option>
           ${opcionesPerfiles}
         </select>
         <select class="sel-estado" data-libro="${libro.id}">
@@ -829,7 +831,8 @@ function renderListaAsignacion(){
           <option value="revisando" ${fila?.estado==='revisando'?'selected':''}>Revisando</option>
           <option value="terminada" ${fila?.estado==='terminada'?'selected':''}>Terminada</option>
         </select>
-        <button class="btn pequeño" onclick="asignarLibro('${libro.id}')">Asignar</button>
+        <input type="number" class="input-porcentaje" data-libro="${libro.id}" min="0" max="100" placeholder="% traducido" value="${porcentajeActual}" style="width:110px">
+        <button class="btn pequeño" onclick="asignarLibro('${libro.id}')">${fila && fila.escogida ? 'Guardar' : 'Asignar'}</button>
         ${fila && fila.escogida ? `<button class="btn secundario pequeño" onclick="liberarLibro('${libro.id}')">Dejar libre</button>` : ''}
       </div>
     </div>
@@ -839,19 +842,35 @@ function renderListaAsignacion(){
 async function asignarLibro(libroId){
   const select = document.querySelector(`.sel-perfil[data-libro="${libroId}"]`);
   const selectEstado = document.querySelector(`.sel-estado[data-libro="${libroId}"]`);
+  const inputPorcentaje = document.querySelector(`.input-porcentaje[data-libro="${libroId}"]`);
   const perfilId = select.value;
-  if(!perfilId){
+  const filaExistente = progresoAsignacion[libroId];
+
+  // Si no se elige traductora nueva pero ya había una asignada, se mantiene
+  // (esto permite actualizar solo el estado o el porcentaje sin reasignar).
+  if(!perfilId && !(filaExistente && filaExistente.escogida)){
     alert('Elige primero a quién se la asignas.');
     return;
   }
-  const perfil = perfiles.find(p => p.id === perfilId);
+
+  let escogidaPor = filaExistente ? filaExistente.escogida_por : '';
+  let escogidaPorEmail = filaExistente ? filaExistente.escogida_por_email : '';
+  if(perfilId){
+    const perfil = perfiles.find(p => p.id === perfilId);
+    escogidaPor = perfil.telegram || perfil.email;
+    escogidaPorEmail = perfil.email;
+  }
+
+  const porcentajeStr = inputPorcentaje.value.trim();
+  let porcentaje = porcentajeStr === '' ? null : Math.max(0, Math.min(100, Number(porcentajeStr)));
 
   const { error } = await supa.from('novelas_traducir').upsert({
     libro_id: libroId,
     escogida: true,
-    escogida_por: perfil.telegram || perfil.email,
-    escogida_por_email: perfil.email,
-    estado: selectEstado.value
+    escogida_por: escogidaPor,
+    escogida_por_email: escogidaPorEmail,
+    estado: selectEstado.value,
+    progreso_porcentaje: porcentaje
   }, { onConflict: 'libro_id' });
 
   if(error){
