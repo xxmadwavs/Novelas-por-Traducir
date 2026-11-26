@@ -16,6 +16,36 @@
 
 const LIBROS = [
   {
+    "id": "for-her-catching-a-butterfly",
+    "titulo": "For Her: Catching a Butterfly",
+    "autora": "KWONAE",
+    "anio": 2026,
+    "paginas": 330,
+    "portada": "https://m.media-amazon.com/images/I/812edMG3JnL._SL1500_.jpg",
+    "sinopsis": "Sadavir Sirachaichet es una maestra perfumista, reconocida por su excepcional habilidad para crear aromas que despiertan las emociones más profundas. Pero cuando su última fragancia es destrozada públicamente por Yara Rojchayarom, una famosa de gran repercusión mediática, la reacción negativa resulta imposible de ignorar. Decidida a proteger su reputación, Sadavir utiliza su influencia para arrebatarle a Yara la carrera que tanto ama. Sin embargo, pronto las circunstancias las obligan a llegar a un acuerdo incómodo: jefa y empleada. A medida que el resentimiento da paso poco a poco a la comprensión, Yara descubre a la mujer que se esconde tras la fría apariencia de Sadavir, mientras que Sadavir encuentra una inspiración inesperada en la presencia de Yara. Al igual que una fragancia elaborada con esmero, sus sentimientos se van desarrollando nota a nota hasta convertirse en una atracción innegable. Pero el amor, al igual que la fragancia, es delicado. Con los malentendidos y el orgullo interponiéndose en su camino, ¿se arriesgarán a perderlo todo para seguir sus corazones?",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": true,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": true
+  },
+  {
+    "id": "love-s-echoes",
+    "titulo": "Love's Echoes",
+    "autora": "Bangphan Homjan",
+    "anio": 2026,
+    "paginas": null,
+    "portada": "https://preview.redd.it/various-gmmtv-illustrated-novel-covers-v0-6mbnqjjfdgvh1.jpg?width=800&format=pjpg&auto=webp&s=6cf6c6fb3c96504af03430aa9834d34020da4fa4",
+    "sinopsis": "Escribe una canción de amor para expresar lo que siente, pero antes de poder terminarla, va perdiendo poco a poco la audición.\n\nClara es una estrella en ascenso en el mundo de los ídolos.\n\nNew es un compositor genial que padece un trastorno genético incurable.\n\nTras más de diez años de separación, el destino los ha vuelto a unir. Con ello llegan una canción inacabada, una palabra que nunca se dijeron y un tiempo que se agota. Antes de que todos los sonidos se desvanezcan, recomponen su amor hecho añicos.\n\nA través de la música, el lenguaje de signos y el silencio, antes de que la música desaparezca… para siempre.\n\nHay canciones que tardan toda una vida en escucharse hasta el final.",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": true,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": true
+  },
+  {
     "id": "love-me-to-hurt-me",
     "titulo": "Love Me To Hurt Me",
     "autora": "Lalanon",
