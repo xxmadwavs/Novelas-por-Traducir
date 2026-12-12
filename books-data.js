@@ -16,51 +16,6 @@
 
 const LIBROS = [
   {
-    "id": "for-her-catching-a-butterfly",
-    "titulo": "For Her: Catching a Butterfly",
-    "autora": "KWONAE",
-    "anio": 2026,
-    "paginas": 330,
-    "portada": "https://m.media-amazon.com/images/I/812edMG3JnL._SL1500_.jpg",
-    "sinopsis": "Sadavir Sirachaichet es una maestra perfumista, reconocida por su excepcional habilidad para crear aromas que despiertan las emociones más profundas. Pero cuando su última fragancia es destrozada públicamente por Yara Rojchayarom, una famosa de gran repercusión mediática, la reacción negativa resulta imposible de ignorar. Decidida a proteger su reputación, Sadavir utiliza su influencia para arrebatarle a Yara la carrera que tanto ama. Sin embargo, pronto las circunstancias las obligan a llegar a un acuerdo incómodo: jefa y empleada. A medida que el resentimiento da paso poco a poco a la comprensión, Yara descubre a la mujer que se esconde tras la fría apariencia de Sadavir, mientras que Sadavir encuentra una inspiración inesperada en la presencia de Yara. Al igual que una fragancia elaborada con esmero, sus sentimientos se van desarrollando nota a nota hasta convertirse en una atracción innegable. Pero el amor, al igual que la fragancia, es delicado. Con los malentendidos y el orgullo interponiéndose en su camino, ¿se arriesgarán a perderlo todo para seguir sus corazones?",
-    "escogida": false,
-    "escogidaPor": "",
-    "serie": true,
-    "saga": "",
-    "sagaNumero": null,
-    "nueva": true
-  },
-  {
-    "id": "love-s-echoes",
-    "titulo": "Love's Echoes",
-    "autora": "Bangphan Homjan",
-    "anio": 2026,
-    "paginas": null,
-    "portada": "https://preview.redd.it/various-gmmtv-illustrated-novel-covers-v0-6mbnqjjfdgvh1.jpg?width=800&format=pjpg&auto=webp&s=6cf6c6fb3c96504af03430aa9834d34020da4fa4",
-    "sinopsis": "Escribe una canción de amor para expresar lo que siente, pero antes de poder terminarla, va perdiendo poco a poco la audición.\n\nClara es una estrella en ascenso en el mundo de los ídolos.\n\nNew es un compositor genial que padece un trastorno genético incurable.\n\nTras más de diez años de separación, el destino los ha vuelto a unir. Con ello llegan una canción inacabada, una palabra que nunca se dijeron y un tiempo que se agota. Antes de que todos los sonidos se desvanezcan, recomponen su amor hecho añicos.\n\nA través de la música, el lenguaje de signos y el silencio, antes de que la música desaparezca… para siempre.\n\nHay canciones que tardan toda una vida en escucharse hasta el final.",
-    "escogida": false,
-    "escogidaPor": "",
-    "serie": true,
-    "saga": "",
-    "sagaNumero": null,
-    "nueva": true
-  },
-  {
-    "id": "love-me-to-hurt-me",
-    "titulo": "Love Me To Hurt Me",
-    "autora": "Lalanon",
-    "anio": 2026,
-    "paginas": 449,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/481099/Thumbnail/book_detail_large.gif?3",
-    "sinopsis": "Kasira es fuerza, orgullo y pasión. Atthawadi es paciencia, sinceridad y devoción silenciosa. Fueron amantes, hasta que una dolorosa traición las separó. Años después, Kasira aún no puede perdonar a la mujer que creyó que la había engañado.\n\nCuando Atthawadi regresa a su vida, viejas heridas y sentimientos resurgen. Entonces, un despiadado hombre de negocios pone sus ojos en las tierras y la fortuna de la familia Maneeya.\n\nCon el amor y la familia en juego, ¿cómo afrontará Kasira las dos batallas que ahora se le presentan?",
-    "escogida": false,
-    "escogidaPor": "",
-    "serie": true,
-    "saga": "",
-    "sagaNumero": null,
-    "nueva": true
-  },
-  {
     "id": "only-you-are-superior",
     "titulo": "Only you are superior",
     "autora": "Flower of memory",
@@ -73,7 +28,7 @@ const LIBROS = [
     "serie": true,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "love-in-the-fast-lane",
@@ -88,7 +43,7 @@ const LIBROS = [
     "serie": true,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "little-bit-little-more",
@@ -103,7 +58,7 @@ const LIBROS = [
     "serie": false,
     "saga": "",
     "sagaNumero": null,
-    "nueva": true
+    "nueva": false
   },
   {
     "id": "beside-the-dragon",
@@ -211,21 +166,6 @@ const LIBROS = [
     "nueva": false
   },
   {
-    "id": "ava-in-march",
-    "titulo": "Ava in March",
-    "autora": "reallyb",
-    "anio": 2026,
-    "paginas": 254,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/458658/Thumbnail/book_detail_large.gif?5",
-    "sinopsis": "La distancia puede suponer un reto para las parejas. Pero cuando se trata de la amistad, por muy lejos que estén dos personas, no hay motivo para preocuparse.\n\nAva y Mena comparten esa convicción. Lo que no saben es que crecer sin verse la una a la otra es el comienzo de un cambio profundo.",
-    "escogida": false,
-    "escogidaPor": "",
-    "serie": false,
-    "saga": "Roller Coaster",
-    "sagaNumero": 4,
-    "nueva": false
-  },
-  {
     "id": "merry-go-round",
     "titulo": "Merry-Go-Round",
     "autora": "reallyb",
@@ -237,7 +177,7 @@ const LIBROS = [
     "escogidaPor": "",
     "serie": false,
     "saga": "Roller Coaster",
-    "sagaNumero": 6,
+    "sagaNumero": 5,
     "nueva": false
   },
   {
@@ -418,21 +358,6 @@ const LIBROS = [
     "serie": true,
     "saga": "",
     "sagaNumero": null,
-    "nueva": false
-  },
-  {
-    "id": "remain-vol-02",
-    "titulo": "Remain Vol.02",
-    "autora": "Flower of Memory",
-    "anio": 2025,
-    "paginas": 272,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/368539/Thumbnail/book_detail_large.gif?3",
-    "sinopsis": "Sé que esto nunca durará, pero mi corazón es traicionero. Aunque la realidad siempre me recuerda cuál es mi situación, estoy demasiado metida en esto, mi corazón no podría dejarte marchar...",
-    "escogida": true,
-    "escogidaPor": "Haruka Velasco",
-    "serie": true,
-    "saga": "Remain",
-    "sagaNumero": 2,
     "nueva": false
   },
   {
@@ -653,7 +578,7 @@ const LIBROS = [
     "paginas": 515,
     "portada": "https://cdn-local.mebmarket.com/meb/server1/343980/Thumbnail/book_detail_large.gif?8",
     "sinopsis": "Una novela de comedia romántica sobre un ingeniero inteligente y una guapa vicepresidenta.\nEsta historia te hará sonreír, reír y llorar.",
-    "escogida": true,
+    "escogida": false,
     "escogidaPor": "Capricornia",
     "serie": true,
     "saga": "Somewhere Somehow",
@@ -668,7 +593,7 @@ const LIBROS = [
     "paginas": 550,
     "portada": "https://cdn-local.mebmarket.com/meb/server1/361134/Thumbnail/book_detail_large.gif?4",
     "sinopsis": "Una novela de comedia romántica sobre un ingeniero inteligente y una guapa vicepresidenta.\nEsta historia te hará sonreír, reír y llorar.",
-    "escogida": true,
+    "escogida": false,
     "escogidaPor": "Capricornia",
     "serie": true,
     "saga": "Somewhere Somehow",
