@@ -16,6 +16,36 @@
 
 const LIBROS = [
   {
+    "id": "somewhere-somehow-vol-2",
+    "titulo": "Somewhere Somehow Vol.2",
+    "autora": "MonMaw",
+    "anio": 2025,
+    "paginas": 550,
+    "portada": "https://cdn-local.mebmarket.com/meb/server1/361134/Thumbnail/book_detail_large.gif?4",
+    "sinopsis": "Una novela de comedia romántica sobre un ingeniero inteligente y una guapa vicepresidenta.\nEsta historia te hará sonreír, reír y llorar.",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": true,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": false
+  },
+  {
+    "id": "somewhere-somehow-vol-1",
+    "titulo": "Somewhere Somehow vol. 1",
+    "autora": "MonMaw",
+    "anio": null,
+    "paginas": 515,
+    "portada": "https://cdn-local.mebmarket.com/meb/server1/343980/Thumbnail/book_detail_large.gif?8",
+    "sinopsis": "Una novela de comedia romántica sobre un ingeniero inteligente y una guapa vicepresidenta.\nEsta historia te hará sonreír, reír y llorar.",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": true,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": false
+  },
+  {
     "id": "only-you-are-superior",
     "titulo": "Only you are superior",
     "autora": "Flower of memory",
@@ -568,36 +598,6 @@ const LIBROS = [
     "serie": false,
     "saga": "",
     "sagaNumero": null,
-    "nueva": false
-  },
-  {
-    "id": "somewhere-somehow-vol-1",
-    "titulo": "Somewhere Somehow vol. 1",
-    "autora": "MonMaw",
-    "anio": 2025,
-    "paginas": 515,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/343980/Thumbnail/book_detail_large.gif?8",
-    "sinopsis": "Una novela de comedia romántica sobre un ingeniero inteligente y una guapa vicepresidenta.\nEsta historia te hará sonreír, reír y llorar.",
-    "escogida": false,
-    "escogidaPor": "Capricornia",
-    "serie": true,
-    "saga": "Somewhere Somehow",
-    "sagaNumero": 1,
-    "nueva": false
-  },
-  {
-    "id": "somewhere-somehow-vol-2",
-    "titulo": "Somewhere Somehow Vol.2",
-    "autora": "MonMaw",
-    "anio": 2025,
-    "paginas": 550,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/361134/Thumbnail/book_detail_large.gif?4",
-    "sinopsis": "Una novela de comedia romántica sobre un ingeniero inteligente y una guapa vicepresidenta.\nEsta historia te hará sonreír, reír y llorar.",
-    "escogida": false,
-    "escogidaPor": "Capricornia",
-    "serie": true,
-    "saga": "Somewhere Somehow",
-    "sagaNumero": 2,
     "nueva": false
   }
 ];
