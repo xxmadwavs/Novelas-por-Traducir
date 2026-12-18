@@ -271,21 +271,6 @@ const LIBROS = [
     "nueva": false
   },
   {
-    "id": "mistress-g",
-    "titulo": "MISTRESS G",
-    "autora": "Zezeho",
-    "anio": 2026,
-    "paginas": 431,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/441747/Thumbnail/book_detail_large.gif?2",
-    "sinopsis": "BDSM\n\nTodo comienza con un juego de copas en la fiesta de fin de año de la empresa.\nNamcha, una oficinista corriente que se siente vacía y sin rumbo, ya ha redactado su carta de dimisión. Tiene pensado dejarlo en cuanto empiece el año nuevo y volver a casa para encontrarle sentido a su vida. Pero esa noche, el destino la sitúa en el mismo grupo de copas que la única mujer de la que nunca imaginó que podría acercarse.\nGerana —a quien todos llaman Miss G—, la directora ejecutiva de ventas. Elegante, serena y absolutamente inalcanzable, domina la sala sin siquiera esforzarse. Cuando la botella se detiene frente a Namcha, un simple juego de «Verdad o reto» se convierte en algo completamente distinto. La voz de Miss G es suave, su sonrisa dulce pero peligrosa:\n«¿Te atreverías a arrodillarte y besar la punta de mi tacón de aguja?».\nNamcha obedece, temblando, y algo dentro de ella se despierta. Algo que lleva años reprimiendo. Al levantarse, sus ojos se fijan en un tatuaje familiar en el tobillo de la señorita G, idéntico al de una Ama a la que ha seguido en secreto por Internet.\nDe repente, su vida vacía tiene un rumbo. Pero el camino por delante no es sencillo. Miss G se yergue a una altura inalcanzable y, lo que es peor, cuando Namcha intenta tantear el terreno, Miss G sonríe dulcemente y se hace la inocente, como si no tuviera ni idea de lo que significa siquiera el BDSM.",
-    "escogida": false,
-    "escogidaPor": "",
-    "serie": false,
-    "saga": "",
-    "sagaNumero": null,
-    "nueva": false
-  },
-  {
     "id": "the-wathinwanits",
     "titulo": "The Wathinwanits",
     "autora": "Salmon",
