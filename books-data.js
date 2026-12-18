@@ -16,6 +16,21 @@
 
 const LIBROS = [
   {
+    "id": "love-above-the-clouds",
+    "titulo": "Love Above The Clouds",
+    "autora": "VANILLASIGN",
+    "anio": 2026,
+    "paginas": 651,
+    "portada": "https://cdn-local.mebmarket.com/meb/server1/487660/Thumbnail/book_detail_large.gif?3",
+    "sinopsis": "—Estás preciosa con este vestido —dijo Varithorn, recorriendo con el dedo el tirante del vestido de Lalita—. Sus ojos, negros como el azabache, brillaban de satisfacción—. Pero me gusta más cuando te lo quitas.\n\nVarithorn Nimmansindh, la propietaria del imperio tecnológico más poderoso de Asia. Le gustaba tenerlo todo bajo su control, ya fuera su negocio de cien mil millones, la política de alto nivel o las personas que la rodeaban.\n\nLalita Tharntechakul, la mujer que se había convertido en su nueva asesora jurídica.\n\n«Gracias por el cumplido, señorita Cir». Lalita le devolvió la sonrisa sin apartar la mirada. Se quedó mirando fijamente esos ojos oscuros, tan insondables como el océano.\n\n«Todos los asistentes a la fiesta no paraban de hablar de ti», susurró Varithorn, con su voz suave y melosa, llena de seducción. «Pero nunca sabrán lo apasionada que eres en la cama».\n\nAquella voz era como un hechizo que atraía a Lalita hacia ella, aunque su instinto le advertía de que no confiara en todo lo que se escondía tras la sonrisa de Varithorn.\n\nDetrás de toda esa riqueza y poder, existía un código secreto llamado Edelweiss. Y Lalita estaba segura de que Varithorn sabía algo al respecto, o incluso de que podría estar directamente implicada.\n\nPero cuando los suaves labios de aquella mujer rozaron ligeramente los suyos, todas las advertencias casi se desvanecieron.\n\n«¿Te puedes quedar esta noche?», preguntó Varithorn, en un tono que dejaba claro que no aceptaría un «no» por respuesta.\n\nBajo el traje caro y el reloj de lujo\n\nse esconde un secreto que, si se revelara, lo cambiaría todo.\n\nEn un mundo en el que todo el mundo lleva una máscara,\n\nel amor podría ser el juego más peligroso de todos.\n\n. . . . . . .\n\nAdvertencia: escenas explícitas, peleas, armas, sangre, traición, enfrentamientos verbales",
+    "escogida": false,
+    "escogidaPor": "",
+    "serie": false,
+    "saga": "",
+    "sagaNumero": null,
+    "nueva": false
+  },
+  {
     "id": "somewhere-somehow-vol-2",
     "titulo": "Somewhere Somehow Vol.2",
     "autora": "MonMaw",
