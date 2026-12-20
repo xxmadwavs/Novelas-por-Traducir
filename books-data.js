@@ -16,21 +16,6 @@
 
 const LIBROS = [
   {
-    "id": "love-above-the-clouds",
-    "titulo": "Love Above The Clouds",
-    "autora": "VANILLASIGN",
-    "anio": 2026,
-    "paginas": 651,
-    "portada": "https://cdn-local.mebmarket.com/meb/server1/487660/Thumbnail/book_detail_large.gif?3",
-    "sinopsis": "—Estás preciosa con este vestido —dijo Varithorn, recorriendo con el dedo el tirante del vestido de Lalita—. Sus ojos, negros como el azabache, brillaban de satisfacción—. Pero me gusta más cuando te lo quitas.\n\nVarithorn Nimmansindh, la propietaria del imperio tecnológico más poderoso de Asia. Le gustaba tenerlo todo bajo su control, ya fuera su negocio de cien mil millones, la política de alto nivel o las personas que la rodeaban.\n\nLalita Tharntechakul, la mujer que se había convertido en su nueva asesora jurídica.\n\n«Gracias por el cumplido, señorita Cir». Lalita le devolvió la sonrisa sin apartar la mirada. Se quedó mirando fijamente esos ojos oscuros, tan insondables como el océano.\n\n«Todos los asistentes a la fiesta no paraban de hablar de ti», susurró Varithorn, con su voz suave y melosa, llena de seducción. «Pero nunca sabrán lo apasionada que eres en la cama».\n\nAquella voz era como un hechizo que atraía a Lalita hacia ella, aunque su instinto le advertía de que no confiara en todo lo que se escondía tras la sonrisa de Varithorn.\n\nDetrás de toda esa riqueza y poder, existía un código secreto llamado Edelweiss. Y Lalita estaba segura de que Varithorn sabía algo al respecto, o incluso de que podría estar directamente implicada.\n\nPero cuando los suaves labios de aquella mujer rozaron ligeramente los suyos, todas las advertencias casi se desvanecieron.\n\n«¿Te puedes quedar esta noche?», preguntó Varithorn, en un tono que dejaba claro que no aceptaría un «no» por respuesta.\n\nBajo el traje caro y el reloj de lujo\n\nse esconde un secreto que, si se revelara, lo cambiaría todo.\n\nEn un mundo en el que todo el mundo lleva una máscara,\n\nel amor podría ser el juego más peligroso de todos.\n\n. . . . . . .\n\nAdvertencia: escenas explícitas, peleas, armas, sangre, traición, enfrentamientos verbales",
-    "escogida": false,
-    "escogidaPor": "",
-    "serie": false,
-    "saga": "",
-    "sagaNumero": null,
-    "nueva": false
-  },
-  {
     "id": "somewhere-somehow-vol-2",
     "titulo": "Somewhere Somehow Vol.2",
     "autora": "MonMaw",
@@ -158,21 +143,6 @@ const LIBROS = [
     "paginas": 37,
     "portada": "https://cdn-local.mebmarket.com/meb/server1/465513/Thumbnail/book_detail_large.gif?2",
     "sinopsis": "La soledad la llevó a buscar a alguien con quien pasar el rato.\nPero este chico de cara de ángel no era tan inocente como ella pensaba.\nCuando ella se lo propuso...\n¡Ella no dudó en acceder!\nCon un amor ardiente y dulce.\nLo que empezó como un juego para pasar el rato...\nacabó convirtiéndose en una derrota para ella ante su malicia.",
-    "escogida": false,
-    "escogidaPor": "",
-    "serie": false,
-    "saga": "",
-    "sagaNumero": null,
-    "nueva": false
-  },
-  {
-    "id": "the-editor-s-midlife-love",
-    "titulo": "The Editor’s Midlife Love",
-    "autora": "3dokjix",
-    "anio": 2026,
-    "paginas": 464,
-    "portada": "https://m.media-amazon.com/images/I/816s7UsLW6L._SL1500_.jpg",
-    "sinopsis": "A sus cuarenta años, Kulnida, conocida como la profesora Pla, ha dedicado su vida a mantener a su familia y a criar a su hija pequeña. Cuando las dificultades económicas la llevan a aceptar un trabajo inesperado como editora de Phakthima —o Por—, una autora de éxito que vive recluida, nunca imagina que una sola decisión cambiará su vida para siempre.\nPara Phakthima, que hace tiempo que perdió la pasión por escribir, conocer a Kulnida reaviva no solo su creatividad, sino también un corazón que creía que nunca volvería a amar.\nA medida que las dos mujeres se van acercando, ¿podrán superar las sombras del pasado y descubrir que nunca es demasiado tarde para una segunda oportunidad en el amor?",
     "escogida": false,
     "escogidaPor": "",
     "serie": false,
